@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # AI-Powered Mock Interview Platform
 
 ## Description
@@ -58,3 +59,6 @@ Contributions are welcome! If you'd like to contribute to this project, please f
 
 
 
+=======
+# AI-Mock-Interview-Platform
+>>>>>>> 62ec9b56e6b3fea827e8ab0b1d3baf8a0b688cd3
